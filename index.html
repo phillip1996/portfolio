@@ -85,7 +85,6 @@
     }
     .nav-links a:hover { color: var(--text); }
 
-    /* Theme toggle button */
     .theme-toggle {
       background: var(--surface2);
       border: 1px solid var(--border);
@@ -99,7 +98,6 @@
     }
     .theme-toggle:hover { color: var(--text); border-color: var(--accent); }
 
-    /* Mobile nav toggle */
     .nav-toggle {
       display: none;
       background: var(--surface2);
@@ -114,7 +112,6 @@
     }
     .nav-toggle:hover { color: var(--text); border-color: var(--accent); }
 
-    /* Mobile menu */
     .mobile-menu {
       display: none;
       position: fixed;
@@ -513,7 +510,7 @@
         <h1>Hi, I'm Phillip —<br/>a <span class="grad">Full-Stack</span><br/>Developer.</h1>
         <p class="hero-sub">Laravel · React · Vue · PHP · MySQL</p>
         <p class="hero-bio">
-          I build web products that work — from internal enterprise platforms to public-facing SaaS applications. Currently building <strong style="color:var(--text)">Tiqly</strong>, an event ticketing platform for the Nigerian market.
+          I build web products that work — from internal enterprise platforms to public-facing SaaS applications. Co-founder and CTO of <strong style="color:var(--text)">Tiqly</strong>, the event ticketing platform for the Nigerian market, now live.
         </p>
         <div class="hero-btns">
           <a href="#projects" class="btn btn-primary">See my work ↓</a>
@@ -568,6 +565,7 @@
               <span class="tech-pill"><i class="ti ti-brand-typescript"></i> TypeScript</span>
               <span class="tech-pill"><i class="ti ti-api"></i> REST APIs</span>
               <span class="tech-pill"><i class="ti ti-brand-git"></i> Git</span>
+              <span class="tech-pill"><i class="ti ti-cloud"></i> AWS (Basics)</span>
             </div>
           </div>
         </div>
@@ -581,7 +579,7 @@
             <div class="lbl"> years building business-critical systems</div>
           </div>
           <div class="stat-card">
-            <div class="num" data-count="6">0</div>
+            <div class="num" data-count="8">0</div>
             <div class="lbl">Web products built and shipped</div>
           </div>
           <div class="stat-card">
@@ -603,16 +601,16 @@
       </div>
       <div class="projects-grid">
 
-        <!-- TIQLY -->
+        <!-- TIQLY (LIVE) -->
         <div class="project-card">
-          <div class="project-thumb" onclick="openModal('Tiqly')">
+          <div class="project-thumb" onclick="window.open('https://www.tiqly.africa', '_blank')">
             <img src="img/tiqly.png" alt="Tiqly screenshot" />
             <div class="project-thumb-overlay"></div>
-            <span class="project-badge badge-building">In Development</span>
+            <span class="project-badge badge-live">Live</span>
           </div>
           <div class="project-body">
             <div class="project-title">Tiqly</div>
-            <div class="project-desc">A full-stack event ticketing SaaS built for Nigeria. Organizers publish events, set ticket tiers, and get paid via Paystack. Attendees book in seconds on mobile.</div>
+            <div class="project-desc">A full-stack event ticketing SaaS built for Nigeria. Organizers publish events, set ticket tiers, and get paid via Paystack. Attendees book in seconds on mobile. Co-founded and built end-to-end.</div>
             <div class="project-impact">
               <span><i class="ti ti-bolt"></i> Paystack payments</span>
               <span><i class="ti ti-layout-dashboard"></i> Organizer & admin dashboards</span>
@@ -626,8 +624,66 @@
               <span class="project-tag"><i class="ti ti-cloud"></i> SaaS</span>
             </div>
             <div class="project-links">
-              <button class="proj-link proj-link-primary" onclick="openModal('Tiqly')"><i class="ti ti-world"></i> Live (Coming Soon)</button>
-              <a href="https://github.com/phillip1996/tiqly" target="_blank" class="proj-link proj-link-secondary"><i class="ti ti-brand-github"></i> GitHub</a>
+              <a href="https://www.tiqly.africa" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
+              <button class="proj-link proj-link-private" disabled><i class="ti ti-lock"></i> Private Repo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TRIBES EMPIRE -->
+        <div class="project-card">
+          <div class="project-thumb" onclick="openModal('Tribes Empire')">
+            <img src="img/tribesempire.png" alt="Tribes Empire screenshot" />
+            <div class="project-thumb-overlay"></div>
+            <span class="project-badge badge-live">E-commerce</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Tribes Empire</div>
+            <div class="project-desc">An e-commerce storefront for a Lagos corporate-wear brand selling shoes, bags, belts and wallets. Includes product filtering, an admin-managed hero slider, Paystack checkout, customer order history and a full admin dashboard.</div>
+            <div class="project-impact">
+              <span><i class="ti ti-shopping-cart"></i> Online storefront</span>
+              <span><i class="ti ti-credit-card"></i> Paystack checkout</span>
+              <span><i class="ti ti-layout-dashboard"></i> Admin dashboard</span>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag"><i class="ti ti-brand-laravel"></i> Laravel</span>
+              <span class="project-tag"><i class="ti ti-brand-php"></i> PHP</span>
+              <span class="project-tag"><i class="ti ti-file-code"></i> Blade</span>
+              <span class="project-tag"><i class="ti ti-database"></i> MySQL</span>
+              <span class="project-tag"><i class="ti ti-credit-card"></i> Paystack</span>
+            </div>
+            <div class="project-links">
+              <button class="proj-link proj-link-primary" onclick="openModal('Tribes Empire')"><i class="ti ti-world"></i> Live (Coming Soon)</button>
+              <button class="proj-link proj-link-private" disabled><i class="ti ti-lock"></i> Private Repo</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- THE LEKKI ASHRAM -->
+        <div class="project-card">
+          <!-- TODO: replace # with the Lekki Ashram live URL -->
+          <div class="project-thumb" onclick="window.open('#', '_blank')">
+            <img src="img/lekkiashram.png" alt="The Lekki Ashram screenshot" />
+            <div class="project-thumb-overlay"></div>
+            <span class="project-badge badge-live">Live</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">The Lekki Ashram</div>
+            <div class="project-desc">A website and admin platform for a yoga and wellness ashram in Lekki. Features a blog with an admin editor, media management, and a support/donations page.</div>
+            <div class="project-impact">
+              <span><i class="ti ti-article"></i> Blog & content admin</span>
+              <span><i class="ti ti-heart"></i> Donations page</span>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag"><i class="ti ti-brand-laravel"></i> Laravel</span>
+              <span class="project-tag"><i class="ti ti-brand-php"></i> PHP</span>
+              <span class="project-tag"><i class="ti ti-brand-vue"></i> Vue.js</span>
+              <span class="project-tag"><i class="ti ti-database"></i> MySQL</span>
+            </div>
+            <div class="project-links">
+              <!-- TODO: replace # with the Lekki Ashram live URL -->
+              <a href="https://lekkiashram.com" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
+              <a href="https://github.com/phillip1996/ashram-website-laravel" target="_blank" class="proj-link proj-link-secondary"><i class="ti ti-brand-github"></i> GitHub</a>
             </div>
           </div>
         </div>
@@ -659,35 +715,36 @@
           </div>
         </div>
 
-       <!-- PARTNERSHIP FOR WELLBEING -->
-      <div class="project-card">
-        <div class="project-thumb" onclick="window.open('https://partnershipforwellbeing.org/', '_blank')">
-          <img src="img/pfw.png" alt="PWF screenshot" />
-          <div class="project-thumb-overlay"></div>
-          <span class="project-badge badge-live">Official Website + Admin</span>
+        <!-- PARTNERSHIP FOR WELLBEING -->
+        <div class="project-card">
+          <div class="project-thumb" onclick="window.open('https://partnershipforwellbeing.org/', '_blank')">
+            <img src="img/pfw.png" alt="PWF screenshot" />
+            <div class="project-thumb-overlay"></div>
+            <span class="project-badge badge-live">Official Website + Admin</span>
+          </div>
+          <div class="project-body">
+            <div class="project-title">Partnership for Wellbeing Foundation — Official Website & Admin Portal</div>
+            <div class="project-desc">The complete digital ecosystem for an NGO. Built the public-facing official website with Next.js, and the full-featured admin portal with Laravel/Blade. Includes authentication, CMS for non-technical staff, donor/volunteer management, and admin dashboards across education, health and community programs.</div>
+            <div class="project-impact">
+              <span><i class="ti ti-bolt"></i> 45% faster API</span>
+              <span><i class="ti ti-clock"></i> 60% less content update time</span>
+              <span><i class="ti ti-file-check"></i> 35% more form completions</span>
+            </div>
+            <div class="project-tags">
+              <span class="project-tag"><i class="ti ti-brand-nextjs"></i> Next.js</span>
+              <span class="project-tag"><i class="ti ti-brand-react"></i> React</span>
+              <span class="project-tag"><i class="ti ti-brand-laravel"></i> Laravel</span>
+              <span class="project-tag"><i class="ti ti-file-code"></i> Blade</span>
+              <span class="project-tag"><i class="ti ti-brand-php"></i> PHP</span>
+              <span class="project-tag"><i class="ti ti-database"></i> MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://partnershipforwellbeing.org/" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
+              <a href="https://github.com/phillip1996/Partnership-for-wellbeing" target="_blank" class="proj-link proj-link-secondary"><i class="ti ti-brand-github"></i> GitHub</a>
+            </div>
+          </div>
         </div>
-        <div class="project-body">
-          <div class="project-title">Partnership for Wellbeing Foundation — Official Website & Admin Portal</div>
-          <div class="project-desc">The complete digital ecosystem for an NGO. Built the public-facing official website with Next.js, and the full-featured admin portal with Laravel/Blade. Includes authentication, CMS for non-technical staff, donor/volunteer management, and admin dashboards across education, health and community programs.</div>
-          <div class="project-impact">
-            <span><i class="ti ti-bolt"></i> 45% faster API</span>
-            <span><i class="ti ti-clock"></i> 60% less content update time</span>
-            <span><i class="ti ti-file-check"></i> 35% more form completions</span>
-          </div>
-          <div class="project-tags">
-            <span class="project-tag"><i class="ti ti-brand-nextjs"></i> Next.js</span>
-            <span class="project-tag"><i class="ti ti-brand-react"></i> React</span>
-            <span class="project-tag"><i class="ti ti-brand-laravel"></i> Laravel</span>
-            <span class="project-tag"><i class="ti ti-file-code"></i> Blade</span>
-            <span class="project-tag"><i class="ti ti-brand-php"></i> PHP</span>
-            <span class="project-tag"><i class="ti ti-database"></i> MySQL</span>
-          </div>
-          <div class="project-links">
-            <a href="https://partnershipforwellbeing.org/" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
-            <a href="https://github.com/phillip1996/Partnership-for-wellbeing" target="_blank" class="proj-link proj-link-secondary"><i class="ti ti-brand-github"></i> GitHub</a>
-          </div>
-        </div>
-      </div>
+
         <!-- TAG ENERGY -->
         <div class="project-card">
           <div class="project-thumb" onclick="window.open('https://tagenergygroup.net/', '_blank')">
@@ -764,7 +821,7 @@
               <span class="project-tag"><i class="ti ti-brand-firebase"></i> Firebase</span>
             </div>
             <div class="project-links">
-              <a href="https://cine-scout-movie-finder-1dqj3dpxe-phillip-ogbes-projects.vercel.app" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
+              <a href="https://cine-scout-movie-finder.vercel.app/" target="_blank" class="proj-link proj-link-primary"><i class="ti ti-world"></i> Visit Live</a>
               <a href="https://github.com/phillip1996/CineScout-movie-finder" target="_blank" class="proj-link proj-link-secondary"><i class="ti ti-brand-github"></i> GitHub</a>
             </div>
           </div>
@@ -851,8 +908,8 @@
           <a href="https://www.linkedin.com/in/phillip-ogbe-3a9023173" target="_blank" class="btn btn-ghost"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
           <a href="https://github.com/phillip1996" target="_blank" class="btn btn-ghost"><i class="ti ti-brand-github"></i> GitHub</a>
         </div>
-        <p class="contact-email">Or email me directly at <a href="mailto:phillipogbe@gmail.com">phillipogbe@gmail.com</a></p>
-      </div>
+        <!-- <p class="contact-email">Or email me directly at <a href="mailto:phillipogbe@gmail.com">phillipogbe@gmail.com</a></p>
+      </div> -->
     </div>
   </section>
 
@@ -868,7 +925,7 @@
 
   <!-- ═══════════════ FOOTER ═══════════════ -->
   <footer>
-    <p>© 2025 Phillip Ogbe.</p>
+    <p>© 2026 Phillip Ogbe.</p>
     <div class="footer-links">
       <a href="https://github.com/phillip1996" target="_blank"><i class="ti ti-brand-github"></i> GitHub</a>
       <a href="https://www.linkedin.com/in/phillip-ogbe-3a9023173" target="_blank"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
@@ -926,41 +983,25 @@
     function animateStats() {
       statNumbers.forEach(el => {
         const target = parseInt(el.getAttribute('data-count'));
-        const duration = 1500; // ms
+        const duration = 1500;
         const start = performance.now();
 
         function updateCounter(timestamp) {
           const elapsed = timestamp - start;
           const progress = Math.min(elapsed / duration, 1);
-          // Ease out cubic
           const eased = 1 - Math.pow(1 - progress, 3);
           const current = Math.round(eased * target);
 
-          if (target === 100) {
-            el.textContent = current + '%';
-          } else if (target >= 10) {
-            el.textContent = current + '+';
-          } else {
-            el.textContent = current + '+';
-          }
+          el.textContent = target === 100 ? current + '%' : current + '+';
 
           if (progress < 1) {
             requestAnimationFrame(updateCounter);
           } else {
-            if (target === 100) {
-              el.textContent = '100%';
-            } else {
-              el.textContent = target + '+';
-            }
+            el.textContent = target === 100 ? '100%' : target + '+';
           }
         }
 
-        // Reset to 0 first
-        if (target === 100) {
-          el.textContent = '0%';
-        } else {
-          el.textContent = '0+';
-        }
+        el.textContent = target === 100 ? '0%' : '0+';
         requestAnimationFrame(updateCounter);
       });
     }
